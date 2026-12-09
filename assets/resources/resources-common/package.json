@@ -7,5 +7,8 @@
   "dependencies": {
     "jquery": "3.6.4",
     "patternfly": "3.59.5"
+  },
+  "overrides": {
+    "jquery": "$jquery"
   }
 }
